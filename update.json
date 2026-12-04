@@ -1,14 +1,18 @@
 {
   "versionCode": 140,
   "versionName": "1.4.0",
-  "buildId": "3fd201f8d629f320b12ee1ca",
+  "buildId": "1cfccce2414cc16986cca152",
   "apkUrl": "https://raw.githubusercontent.com/Legombonistebiz/GOMBO-BUSINESS-APP/main/apk/Gombo_Business_v1.4.0.apk",
   "changelog": [
     "Comptes : un seul bouton par projet. Chaque compte a son mode de connexion, son identifiant, son mot de passe et ses informations de récupération.",
     "Assistant Gombo : il comprend maintenant toutes les phrases. Quand vous parlez d'un projet de l'application, il vous donne le code et le lien à utiliser, que vous pouvez copier ou ouvrir.",
     "Vidéos de la chaîne : la liste du plus récent au plus ancien, avec le titre, les vues et les j'aime. Toucher une vidéo l'ouvre dans YouTube.",
     "Navigateur : plus de place quand le clavier est ouvert.",
-    "Application plus rapide, surtout en défilant sur les pages."
+    "Application plus rapide, surtout en défilant sur les pages.",
+    "Coupons : toutes les cartes ont la même taille, avec les logos des équipes. Touchez un coupon pour ouvrir sa page complète.",
+    "Matchs : un nom d'équipe écrit un peu différemment (par exemple Pise au lieu de Pisa) est mieux reconnu. Le championnat et le logo sont retrouvés sur Internet.",
+    "Coupons : chaque match a ses deux cases d'équipes (plus besoin d'écrire VS) et la date se choisit dans un calendrier.",
+    "Pronostics : pendant la saisie, des suggestions apparaissent (1X2, double chance, plus ou moins de buts avec n'importe quel nombre, résultat et total, handicap, score exact...). Le champ Championnat n'est plus demandé dans le formulaire d'un match."
   ],
   "forceUpdate": false
 }
