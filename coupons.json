@@ -1,0 +1,41 @@
+[
+  {
+    "titre": "Coupon du Vendredi",
+    "dateEtHeure": "Vendredi 4 Décembre 2026",
+    "bookmaker": "1XBET",
+    "code": "G2NAB",
+    "matchs": [
+      {
+        "equipes": "Deportivo Alavés VS Espanyol",
+        "pronostic": "V1",
+        "cote": "2.031"
+      },
+      {
+        "equipes": "Spartak Kostroma VS SKA-Khabarovsk",
+        "pronostic": "V1 et TP (1.5)",
+        "cote": "2.93"
+      },
+      {
+        "equipes": "Kolding VS Esbjerg fB",
+        "pronostic": "+3 Buts",
+        "cote": "2.16"
+      },
+      {
+        "equipes": "Dila Gori VS Spaeri",
+        "pronostic": "V1",
+        "cote": "1.65"
+      },
+      {
+        "equipes": "Livingston FC VS Raith Rovers",
+        "pronostic": "V1",
+        "cote": "1.87"
+      },
+      {
+        "equipes": "SC Telstar VS Groningen",
+        "pronostic": "V2",
+        "cote": "2.239"
+      }
+    ],
+    "coteTotale": "88.80"
+  }
+]
