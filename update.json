@@ -1,7 +1,7 @@
 {
   "versionCode": 140,
   "versionName": "1.4.0",
-  "buildId": "2fbbb9dc5c0534db03b8b7cb",
+  "buildId": "f2a1adbffe01cc6585d922f6",
   "apkUrl": "https://raw.githubusercontent.com/Legombonistebiz/GOMBO-BUSINESS-APP/main/apk/Gombo_Business_v1.4.0.apk",
   "changelog": [
     "Comptes : un seul bouton par projet. Chaque compte a son mode de connexion, son identifiant, son mot de passe et ses informations de récupération.",
@@ -10,13 +10,8 @@
     "Navigateur : plus de place quand le clavier est ouvert.",
     "Application plus rapide, surtout en défilant sur les pages.",
     "Coupons : toutes les cartes ont la même taille, avec les logos des équipes. Touchez un coupon pour ouvrir sa page complète.",
-    "Championnat : il n'est plus affiché ni enregistré.",
-    "Coupons : chaque match a sa date, son heure, son score et son résultat (✅ ou ❌). Après les matchs, l'application cherche les scores toute seule, marque chaque match gagné ou perdu, puis le coupon.",
-    "Formulaires : les noms d'équipes sont suggérés, un bouton cherche les deux équipes sur Google, et les suggestions (3 lignes qui défilent) laissent le champ visible au-dessus du clavier.",
-    "Pronostics : les suggestions sortent au-dessus du champ, défilent, et précisent « buts » (ex : Plus de 1.5 buts). Seuls les paris ouverts sur vos captures sont proposés.",
-    "Matchs : un nom d'équipe écrit un peu différemment (par exemple Pise au lieu de Pisa) est mieux reconnu. Le championnat et le logo sont retrouvés sur Internet.",
-    "Coupons : chaque match a ses deux cases d'équipes (plus besoin d'écrire VS) et la date se choisit dans un calendrier.",
-    "Pronostics : pendant la saisie, des suggestions apparaissent (1X2, double chance, plus ou moins de buts avec n'importe quel nombre, résultat et total, handicap, score exact...). Le champ Championnat n'est plus demandé dans le formulaire d'un match."
+    "Coupons : après les matchs, l'application cherche les scores toute seule et marque chaque match, puis le coupon, gagné ou perdu.",
+    "Un bouton loupe permet de chercher un match sur Google, depuis un pronostic ou un coupon."
   ],
   "forceUpdate": false
 }
