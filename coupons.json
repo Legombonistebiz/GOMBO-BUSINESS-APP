@@ -8,32 +8,38 @@
       {
         "equipes": "Deportivo Alavés VS Espanyol",
         "pronostic": "V1",
-        "cote": "2.031"
+        "cote": "2.031",
+        "dateEtHeure": "04 Décembre 2026 - 20:00 GMT"
       },
       {
         "equipes": "Spartak Kostroma VS SKA-Khabarovsk",
         "pronostic": "V1 et TP (1.5)",
-        "cote": "2.93"
+        "cote": "2.93",
+        "dateEtHeure": "04 Décembre 2026 - 20:00 GMT"
       },
       {
         "equipes": "Kolding VS Esbjerg fB",
         "pronostic": "+ Plus de 3",
-        "cote": "2.16"
+        "cote": "2.16",
+        "dateEtHeure": "04 Décembre 2026 - 20:00 GMT"
       },
       {
         "equipes": "Dila Gori VS Spaeri",
         "pronostic": "V1",
-        "cote": "1.65"
+        "cote": "1.65",
+        "dateEtHeure": "04 Décembre 2026 - 20:00 GMT"
       },
       {
         "equipes": "Livingston FC VS Raith Rovers",
         "pronostic": "V1",
-        "cote": "1.87"
+        "cote": "1.87",
+        "dateEtHeure": "04 Décembre 2026 - 20:00 GMT"
       },
       {
         "equipes": "SC Telstar VS Groningen",
         "pronostic": "V2",
-        "cote": "2.239"
+        "cote": "2.239",
+        "dateEtHeure": "04 Décembre 2026 - 20:00 GMT"
       }
     ],
     "coteTotale": "88.80"
