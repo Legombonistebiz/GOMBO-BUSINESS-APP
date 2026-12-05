@@ -1,7 +1,7 @@
 {
   "versionCode": 140,
   "versionName": "1.4.0",
-  "buildId": "1cfccce2414cc16986cca152",
+  "buildId": "9179e16ddedc046d6874316d",
   "apkUrl": "https://raw.githubusercontent.com/Legombonistebiz/GOMBO-BUSINESS-APP/main/apk/Gombo_Business_v1.4.0.apk",
   "changelog": [
     "Comptes : un seul bouton par projet. Chaque compte a son mode de connexion, son identifiant, son mot de passe et ses informations de récupération.",
@@ -10,6 +10,8 @@
     "Navigateur : plus de place quand le clavier est ouvert.",
     "Application plus rapide, surtout en défilant sur les pages.",
     "Coupons : toutes les cartes ont la même taille, avec les logos des équipes. Touchez un coupon pour ouvrir sa page complète.",
+    "Championnat : il n'est plus affiché ni enregistré.",
+    "Pronostics : les suggestions sortent au-dessus du champ, défilent, et précisent « buts » (ex : Plus de 1.5 buts). Seuls les paris ouverts sur vos captures sont proposés.",
     "Matchs : un nom d'équipe écrit un peu différemment (par exemple Pise au lieu de Pisa) est mieux reconnu. Le championnat et le logo sont retrouvés sur Internet.",
     "Coupons : chaque match a ses deux cases d'équipes (plus besoin d'écrire VS) et la date se choisit dans un calendrier.",
     "Pronostics : pendant la saisie, des suggestions apparaissent (1X2, double chance, plus ou moins de buts avec n'importe quel nombre, résultat et total, handicap, score exact...). Le champ Championnat n'est plus demandé dans le formulaire d'un match."
