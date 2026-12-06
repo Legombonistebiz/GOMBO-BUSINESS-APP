@@ -43,5 +43,56 @@
       }
     ],
     "coteTotale": "88.80"
+  },
+  {
+    "titre": "Coupon du 6",
+    "dateEtHeure": "Dimanche 6 Décembre 2026",
+    "bookmaker": "1XBET",
+    "code": "QQ6XE",
+    "matchs": [
+      {
+        "equipes": "Crewe Alexandra VS Plymouth Argyle",
+        "pronostic": "V2 et plus de 1.5 buts",
+        "cote": "2.11",
+        "dateEtHeure": "06 Décembre 2026 - 15:15 GMT"
+      },
+      {
+        "equipes": "Troyes AC VS Lyon",
+        "pronostic": "V2",
+        "cote": "2.004",
+        "dateEtHeure": "06 Décembre 2026 - 14:00 GMT"
+      },
+      {
+        "equipes": "Stade Rennais VS Stade Brestois 29",
+        "pronostic": "Plus de 3 buts",
+        "cote": "1.949",
+        "dateEtHeure": "06 Décembre 2026 - 16:15 GMT"
+      },
+      {
+        "equipes": "ADO La Haye VS Excelsior",
+        "pronostic": "V2",
+        "cote": "2.879",
+        "dateEtHeure": "06 Décembre 2026 - 15:45 GMT"
+      },
+      {
+        "equipes": "Royal Antwerp VS Oud-Heverlee Louvain",
+        "pronostic": "V1",
+        "cote": "2.23",
+        "dateEtHeure": "06 Décembre 2026 - 17:30 GMT"
+      },
+      {
+        "equipes": "Brøndby VS Odense",
+        "pronostic": "V1",
+        "cote": "1.74",
+        "dateEtHeure": "06 Décembre 2026 - 15:00 GMT"
+      },
+      {
+        "equipes": "Basel VS Servette",
+        "pronostic": "V1",
+        "cote": "2.52",
+        "dateEtHeure": "06 Décembre 2026 - 13:00 GMT"
+      }
+    ],
+    "coteTotale": "232.00"
   }
 ]
