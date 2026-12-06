@@ -1,7 +1,7 @@
 {
   "versionCode": 140,
   "versionName": "1.4.0",
-  "buildId": "f2a1adbffe01cc6585d922f6",
+  "buildId": "ffc6f61f09d32a3cc8e0e662",
   "apkUrl": "https://raw.githubusercontent.com/Legombonistebiz/GOMBO-BUSINESS-APP/main/apk/Gombo_Business_v1.4.0.apk",
   "changelog": [
     "Comptes : un seul bouton par projet. Chaque compte a son mode de connexion, son identifiant, son mot de passe et ses informations de récupération.",
@@ -11,7 +11,9 @@
     "Application plus rapide, surtout en défilant sur les pages.",
     "Coupons : toutes les cartes ont la même taille, avec les logos des équipes. Touchez un coupon pour ouvrir sa page complète.",
     "Coupons : après les matchs, l'application cherche les scores toute seule et marque chaque match, puis le coupon, gagné ou perdu.",
-    "Un bouton loupe permet de chercher un match sur Google, depuis un pronostic ou un coupon."
+    "Un bouton loupe permet de chercher un match sur Google, depuis un pronostic ou un coupon.",
+    "Accueil : une carte Coupons montre combien sont gagnés, perdus ou en attente.",
+    "Thème sombre : noir pur, avec des couleurs plus vives."
   ],
   "forceUpdate": false
 }
