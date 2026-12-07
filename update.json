@@ -1,7 +1,7 @@
 {
   "versionCode": 140,
   "versionName": "1.4.0",
-  "buildId": "58672949a2cfe60337234a3f",
+  "buildId": "7bc558b428d6a2808e910262",
   "apkUrl": "https://raw.githubusercontent.com/Legombonistebiz/GOMBO-BUSINESS-APP/main/apk/Gombo_Business_v1.4.0.apk",
   "changelog": [
     "Comptes : un seul bouton par projet. Chaque compte a son mode de connexion, son identifiant, son mot de passe et ses informations de récupération.",
@@ -17,7 +17,9 @@
     "Notifications : elles sont regroupées en une seule, qu'on déroule d'un geste.",
     "Coupons : le code et le bouton Copier sont en haut de la fiche, avec le bilan gagnés / perdus.",
     "Airdrops et Wallet : touchez « 1 / 20 » pour sauter directement à un projet ; un indice « Glissez vers le haut » s'affiche la première fois.",
-    "Navigateur : chaque site a sa pastille colorée et son nom de domaine dans les onglets et l'historique."
+    "Accueil : cartes regroupées par thème (Projets, Football, Chaîne et communauté), nouveautés de la semaine sur la carte Airdrops, dernier coupon sur la carte Coupons.",
+    "Navigateur : chaque site a sa pastille colorée et son nom de domaine dans les onglets et l'historique.",
+    "Navigateur : le bouton Reprendre est plus petit et se déplace au doigt. Tous les boutons ont une hauteur minimale confortable."
   ],
   "forceUpdate": false
 }
