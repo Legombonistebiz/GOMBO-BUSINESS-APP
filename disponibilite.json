@@ -2,5 +2,9 @@
   {
     "id": "createur",
     "disponible": true
+  },
+  {
+    "id": "ami",
+    "disponible": true
   }
 ]
