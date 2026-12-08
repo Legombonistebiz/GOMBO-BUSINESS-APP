@@ -94,5 +94,38 @@
       }
     ],
     "coteTotale": "232.00"
+  },
+  {
+    "titre": "Coupon du Mardi 08 Décembre",
+    "dateEtHeure": "Mardi 8 Décembre 2026",
+    "bookmaker": "1XBET",
+    "code": "7KP9H",
+    "matchs": [
+      {
+        "equipes": "Manchester United VS RasenBallsport Leipzig",
+        "pronostic": "V1",
+        "cote": "2.021",
+        "dateEtHeure": "08 Décembre 2026 - 20:00 GMT"
+      },
+      {
+        "equipes": "AEK Athènes VS Galatasaray",
+        "pronostic": "Les deux équipes marquent et plus de 2.5 buts",
+        "cote": "1.82",
+        "dateEtHeure": "08 Décembre 2026 - 20:00 GMT"
+      },
+      {
+        "equipes": "Larne VS Dungannon Swifts",
+        "pronostic": "V1 et plus de 1.5 buts",
+        "cote": "1.75",
+        "dateEtHeure": "08 Décembre 2026 - 19:45 GMT"
+      },
+      {
+        "equipes": "Fc Gonio VS Odishi 1919 Zugdidi",
+        "pronostic": "V1 et plus de 1.5 buts",
+        "cote": "3.1",
+        "dateEtHeure": "08 Décembre 2026 - 14:00 GMT"
+      }
+    ],
+    "coteTotale": "19.95"
   }
 ]
