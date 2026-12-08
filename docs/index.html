@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gombo Business</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gombo Business">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0a0a0c">
+<style>
+:root{--bg:#0a0a0c;--card:#17171c;--txt:#f4f4f6;--mut:#9a9aa6;--acc:#f7931a;--ok:#00d26a;--bad:#ff2d55}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,system-ui,Segoe UI,Roboto,sans-serif;padding-top:env(safe-area-inset-top)}
+main{padding:16px 16px calc(96px + env(safe-area-inset-bottom))}
+h1{font-size:26px;margin:8px 0 14px}
+h2{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;margin:18px 0 8px}
+.card{background:var(--card);border-radius:20px;padding:14px 16px;margin-bottom:10px}
+.card b{display:block;font-size:16px}
+.card small{color:var(--mut);display:block;margin-top:3px;line-height:1.35}
+.row{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.chip{flex:none;border:0;border-radius:50px;padding:10px 15px;background:#26262e;color:var(--txt);font-size:14px;font-weight:600}
+.chip.on{background:var(--acc);color:#111}
+input{width:100%;padding:13px 14px;border-radius:14px;border:1px solid #33333d;background:#101014;color:var(--txt);font-size:16px;margin-bottom:8px}
+.btn{width:100%;border:0;border-radius:50px;padding:15px;background:var(--acc);color:#111;font-size:16px;font-weight:800;margin-top:8px}
+.btn:disabled{opacity:.4}
+.note{color:var(--mut);font-size:12px;line-height:1.4;margin-top:10px}
+.warn{color:#ff8a00;font-size:13px;font-weight:600;margin:10px 0}
+.tag{display:inline-block;border-radius:50px;padding:3px 10px;font-size:12px;font-weight:700}
+.ok{background:#0d3a24;color:var(--ok)}.ko{background:#40111d;color:var(--bad)}.wait{background:#3a2d0d;color:#ffc21a}
+nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));background:#17171c;border-radius:30px;display:flex;justify-content:space-around;padding:8px}
+nav button{flex:1;border:0;background:none;color:var(--mut);font-size:11px;padding:6px 0;border-radius:20px}
+nav button.on{background:#26262e;color:var(--txt)}
+nav span{display:block;font-size:20px}
+.sw{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+.sw input{width:auto;margin:0;transform:scale(1.6)}
+a{color:#6ea8ff}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav"></nav>
+<script>
+const DEPOT="Legombonistebiz/GOMBO-BUSINESS-APP";
+const RAW="https://raw.githubusercontent.com/"+DEPOT+"/refs/heads/main/";
+const NUM={createur:"22870206403",ami:"2250777163612"};
+const RESEAUX={USDT:["TRC20","BEP20"],BTC:["Bitcoin"],ETH:["ERC20"],BNB:["BEP20"],TRX:["TRC20"]};
+const PAIE={createur:["Mix by Yas","Moov Money"],ami:["Moov Money","Wave"]};
+const S={onglet:"accueil",air:[],pro:[],cou:[],dispo:{},f:{crypto:"USDT",reseau:"TRC20",qte:"",adr:"",tel:"",pay:"Mix by Yas",vend:null}};
+const $=s=>document.querySelector(s);
+const esc=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function get(n){try{const r=await fetch(RAW+n+"?t="+Date.now());return r.ok?await r.json():[]}catch(e){return[]}}
+async function charger(){
+  const [a,p,c,d]=await Promise.all([get("airdrops.json"),get("pronostics.json"),get("coupons.json"),get("disponibilite.json")]);
+  S.air=a;S.pro=p;S.cou=c;S.dispo={};d.forEach(o=>S.dispo[o.id]=o.disponible!==false);
+  try{localStorage.setItem("gb_cache",JSON.stringify({a,p,c,d}))}catch(e){}
+  rendre();
+}
+try{const c=JSON.parse(localStorage.getItem("gb_cache")||"null");if(c){S.air=c.a;S.pro=c.p;S.cou=c.c;(c.d||[]).forEach(o=>S.dispo[o.id]=o.disponible!==false)}}catch(e){}
+const ONGLETS=[["accueil","🏠","Accueil"],["airdrops","🎁","Airdrops"],["pronos","⚽","Pronostics"],["crypto","₿","Acheter"],["vendeur","🧰","Vendeur"]];
+function nav(){ $("#nav").innerHTML=ONGLETS.map(([k,i,t])=>`<button class="${S.onglet===k?"on":""}" onclick="aller('${k}')"><span>${i}</span>${t}</button>`).join("") }
+function aller(k){S.onglet=k;rendre();scrollTo(0,0)}
+function statut(m){const g=(m.statut||m.resultat||"").toString().toLowerCase();return g.includes("gagn")?'<span class="tag ok">Gagné</span>':g.includes("perd")?'<span class="tag ko">Perdu</span>':'<span class="tag wait">En attente</span>'}
+function rendre(){
+  nav();let h="";
+  if(S.onglet==="accueil"){
+    h=`<h1>Gombo Business</h1>
+    <div class="card"><b>${S.air.length} airdrops</b><small>Projets gratuits à rejoindre</small></div>
+    <div class="card"><b>${S.pro.length} pronostics · ${S.cou.length} coupons</b><small>Football</small></div>
+    <div class="card"><b>Acheter une crypto</b><small>Faites une demande par WhatsApp à Legombo ou Kadno.</small><button class="btn" onclick="aller('crypto')">Ouvrir</button></div>`;
+  }else if(S.onglet==="airdrops"){
+    h="<h1>Airdrops</h1>"+(S.air.map(a=>`<div class="card"><b>${esc(a.titre)}</b><small>${esc(a.description||"")}</small>${a.codeInvitation?`<small>Code : <b style="display:inline">${esc(a.codeInvitation)}</b></small>`:""}${a.lienParrainage?`<small><a href="${esc(a.lienParrainage)}" target="_blank" rel="noopener">Rejoindre</a></small>`:""}</div>`).join("")||'<div class="card">Chargement…</div>');
+  }else if(S.onglet==="pronos"){
+    h="<h1>Pronostics</h1>"+(S.pro.map(m=>`<div class="card"><b>${esc(m.equipes)}</b><small>${esc(m.dateEtHeure||"")}</small><small>${esc(m.pronosticChoisi||"")} · cote ${esc(m.cote||"")} ${m.score?"· "+esc(m.score):""}</small></div>`).join("")||'<div class="card">Chargement…</div>');
+    h+='<p class="note">Informations à titre indicatif. Aucun résultat n\'est garanti.</p>';
+  }else if(S.onglet==="crypto"){
+    const f=S.f,ami=f.vend==null?/^(\+|00)?225/.test(f.tel.replace(/\s/g,"")):f.vend,id=ami?"ami":"createur",pays=PAIE[id];
+    if(!pays.includes(f.pay))f.pay=pays[0];
+    h=`<h1>Acheter une crypto</h1><h2>Crypto</h2><div class="row">${Object.keys(RESEAUX).map(c=>`<button class="chip ${f.crypto===c?"on":""}" onclick="S.f.crypto='${c}';S.f.reseau=RESEAUX['${c}'][0];rendre()">${c}</button>`).join("")}</div>
+    <h2>Réseau</h2><div class="row">${RESEAUX[f.crypto].map(r=>`<button class="chip ${f.reseau===r?"on":""}" onclick="S.f.reseau='${r}';rendre()">${r}</button>`).join("")}</div>
+    <h2>Informations</h2>
+    <input id="qte" placeholder="Quantité (ex. 50 USDT)" value="${esc(f.qte)}" oninput="S.f.qte=this.value;maj()">
+    <input id="adr" placeholder="Adresse de réception (${f.reseau})" value="${esc(f.adr)}" oninput="S.f.adr=this.value;maj()">
+    <input id="tel" placeholder="Votre numéro (ex. +228…)" inputmode="tel" value="${esc(f.tel)}" oninput="S.f.tel=this.value;majVendeur()">
+    <h2>Vendeur</h2><div class="row"><button class="chip ${!ami?"on":""}" onclick="S.f.vend=false;rendre()">Legombo</button><button class="chip ${ami?"on":""}" onclick="S.f.vend=true;rendre()">Kadno (Côte d'Ivoire)</button></div>
+    ${S.dispo[id]===false?'<div class="warn">Ce vendeur est occupé en ce moment : la réponse peut être plus lente.</div>':""}
+    <h2>Moyen de paiement</h2><div class="row">${pays.map(p=>`<button class="chip ${f.pay===p?"on":""}" onclick="S.f.pay='${p}';rendre()">${p}</button>`).join("")}</div>
+    <p class="note">Le paiement et l'envoi se font hors de l'application, directement avec le vendeur. Vérifiez bien l'adresse et le réseau avant d'envoyer.</p>
+    <button class="btn" id="env" onclick="envoyer()">Envoyer sur WhatsApp</button>`;
+    setTimeout(maj,0);
+  }else{
+    const jeton=localStorage.getItem("gb_jeton")||"";
+    h=`<h1>Espace vendeur</h1>
+    <div class="card"><b>Ma disponibilité (Kadno)</b>
+      <div class="sw"><span>${S.dispo.ami===false?"Occupé":"Disponible"}</span><input type="checkbox" ${S.dispo.ami===false?"":"checked"} ${jeton?"":"disabled"} onchange="basculer(this.checked)"></div>
+      <small id="msg"></small></div>
+    <div class="card"><b>Jeton d'accès</b><small>Collez ici le jeton fourni par Legombo. Il reste uniquement sur cet appareil. Sans lui, vous ne pouvez pas changer votre état.</small>
+      <input id="jeton" type="password" placeholder="Jeton" value="${esc(jeton)}" style="margin-top:8px"><button class="btn" onclick="localStorage.setItem('gb_jeton',$('#jeton').value.trim());rendre()">Enregistrer</button></div>`;
+  }
+  $("#app").innerHTML=h;
+}
+function maj(){const f=S.f,b=$("#env");if(b)b.disabled=!(f.qte.trim()&&f.adr.trim()&&f.tel.trim())}
+function majVendeur(){const ancien=S.f.vend==null;maj();if(ancien){const a=/^(\+|00)?225/.test(S.f.tel.replace(/\s/g,""));if(a!==!!S._ami){S._ami=a;const t=$("#tel"),p=t.selectionStart;rendre();const n=$("#tel");n.focus();n.setSelectionRange(p,p)}}}
+function envoyer(){
+  const f=S.f,ami=f.vend==null?/^(\+|00)?225/.test(f.tel.replace(/\s/g,"")):f.vend,id=ami?"ami":"createur";
+  const m=`Bonjour, je souhaite acheter ${f.qte} (${f.crypto}, réseau ${f.reseau}).\nAdresse de réception : ${f.adr}\nPaiement : ${f.pay}\nMon numéro : ${f.tel}`;
+  location.href="https://wa.me/"+NUM[id]+"?text="+encodeURIComponent(m);
+}
+async function basculer(dispo){
+  const jeton=localStorage.getItem("gb_jeton"),msg=$("#msg"),api="https://api.github.com/repos/"+DEPOT+"/contents/disponibilite.json";
+  const H={Authorization:"Bearer "+jeton,Accept:"application/vnd.github+json"};
+  msg.textContent="Enregistrement…";
+  try{
+    let sha,t=[];const r=await fetch(api+"?ref=main&t="+Date.now(),{headers:H});
+    if(r.status===200){const o=await r.json();sha=o.sha;t=JSON.parse(decodeURIComponent(escape(atob(o.content.replace(/\n/g,"")))))}
+    else if(r.status!==404)throw new Error("Jeton refusé ou accès impossible ("+r.status+")");
+    const x=t.find(o=>o.id==="ami");if(x)x.disponible=dispo;else t.push({id:"ami",disponible:dispo});
+    const body={message:"Disponibilité : ami "+(dispo?"disponible":"occupé"),branch:"main",content:btoa(unescape(encodeURIComponent(JSON.stringify(t,null,2)+"\n")))};
+    if(sha)body.sha=sha;
+    const w=await fetch(api,{method:"PUT",headers:H,body:JSON.stringify(body)});
+    if(w.status!==200&&w.status!==201)throw new Error("Erreur d'enregistrement ("+w.status+")");
+    S.dispo.ami=dispo;msg.textContent="Enregistré.";rendre();
+  }catch(e){msg.textContent=e.message;rendre()}
+}
+// Lien de configuration : ...#jeton=XXXX enregistre le jeton sur cet appareil puis l'efface de l'adresse.
+try{const m=location.hash.match(/jeton=([^&]+)/);if(m){localStorage.setItem("gb_jeton",decodeURIComponent(m[1]));history.replaceState(null,"",location.pathname+location.search);S.onglet="vendeur"}}catch(e){}
+rendre();charger();
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>
