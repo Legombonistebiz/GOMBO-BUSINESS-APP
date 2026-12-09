@@ -127,5 +127,38 @@
       }
     ],
     "coteTotale": "19.95"
+  },
+  {
+    "titre": "Coupon du Mardi 09",
+    "dateEtHeure": "Mercredi 9 Décembre 2026",
+    "bookmaker": "1XBET",
+    "code": "M8SGK",
+    "matchs": [
+      {
+        "equipes": "Arsenal VS Real Madrid",
+        "pronostic": "V1",
+        "cote": "2.325",
+        "dateEtHeure": "09 Décembre 2026 - 20:00 GMT"
+      },
+      {
+        "equipes": "Liverpool VS Porto",
+        "pronostic": "V1",
+        "cote": "1.534",
+        "dateEtHeure": "09 Décembre 2026 - 20:00 GMT"
+      },
+      {
+        "equipes": "Barrow VS Tamworth",
+        "pronostic": "V1",
+        "cote": "1.72",
+        "dateEtHeure": "09 Décembre 2026 - 19:45 GMT"
+      },
+      {
+        "equipes": "Hellas Verona VS Avellino 1912",
+        "pronostic": "V1 et plus de 1.5 buts",
+        "cote": "2.03",
+        "dateEtHeure": "09 Décembre 2026 - 18:00 GMT"
+      }
+    ],
+    "coteTotale": "12.45"
   }
 ]
