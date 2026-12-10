@@ -160,5 +160,26 @@
       }
     ],
     "coteTotale": "12.45"
+  },
+  {
+    "titre": "Coupon du Vendredi 10",
+    "dateEtHeure": "Jeudi 10 Décembre 2026",
+    "bookmaker": "1XBET",
+    "code": "519NM",
+    "matchs": [
+      {
+        "equipes": "Sint-Truidense VS Ajax",
+        "pronostic": "V2",
+        "cote": "2.011",
+        "dateEtHeure": "10 Décembre 2026 - 20:00 GMT"
+      },
+      {
+        "equipes": "Radnicki1923 VS Partizan Belgrade",
+        "pronostic": "V2 et plus de 1.5 buts",
+        "cote": "2.51",
+        "dateEtHeure": "10 Décembre 2026 - 12:00 GMT"
+      }
+    ],
+    "coteTotale": "5.05"
   }
 ]
