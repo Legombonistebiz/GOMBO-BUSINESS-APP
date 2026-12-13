@@ -181,5 +181,26 @@
       }
     ],
     "coteTotale": "5.05"
+  },
+  {
+    "titre": "Coupon du Vendredi 13",
+    "dateEtHeure": "Dimanche 13 Décembre 2026",
+    "bookmaker": "1XBET",
+    "code": "X9BXR",
+    "matchs": [
+      {
+        "equipes": "Lorient VS Lille OSC",
+        "pronostic": "Plus de 2.5 buts",
+        "cote": "2.538",
+        "dateEtHeure": "13 Décembre 2026 - 14:00 GMT"
+      },
+      {
+        "equipes": "VFL Bochum VS Heidenheim",
+        "pronostic": "V1",
+        "cote": "2.11",
+        "dateEtHeure": "13 Décembre 2026 - 12:30 GMT"
+      }
+    ],
+    "coteTotale": "5.36"
   }
 ]
