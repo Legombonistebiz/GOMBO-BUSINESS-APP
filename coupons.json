@@ -202,5 +202,26 @@
       }
     ],
     "coteTotale": "5.36"
+  },
+  {
+    "titre": "Coupon du Lundi 14/12/2026",
+    "dateEtHeure": "Lundi 14 Décembre 2026",
+    "bookmaker": "1XBET",
+    "code": "KAEKT",
+    "matchs": [
+      {
+        "equipes": "Sochaux-Montbeliard VS Montpellier HSC",
+        "pronostic": "V2",
+        "cote": "1.95",
+        "dateEtHeure": "14 Décembre 2026 - 19:45 GMT"
+      },
+      {
+        "equipes": "Atalanta VS Genoa",
+        "pronostic": "V1 et plus de 1.5 buts",
+        "cote": "2.09",
+        "dateEtHeure": "14 Décembre 2026 - 17:30 GMT"
+      }
+    ],
+    "coteTotale": "4.08"
   }
 ]
