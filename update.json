@@ -1,7 +1,7 @@
 {
   "versionCode": 140,
   "versionName": "1.4.0",
-  "buildId": "06163a0dc981f7d0fac71db4",
+  "buildId": "1a4580aa84809cca0a6a8bca",
   "apkUrl": "https://raw.githubusercontent.com/Legombonistebiz/GOMBO-BUSINESS-APP/main/apk/Gombo_Business_v1.4.0.apk",
   "changelog": [
     "Comptes : un seul bouton par projet. Chaque compte a son mode de connexion, son identifiant, son mot de passe et ses informations de récupération.",
